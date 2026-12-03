@@ -9,7 +9,7 @@ This project allows users to read and modify metadata information stored in MP3 
 - Display details such as Title, Artist, Album, Year, Composer and other supported fields.
 - Handle ID3v2.3 tag format.
 - Perform operations through command-line arguments.
-- 
+  
 # Technologies Used
 - C Programming
 - File Handling
@@ -34,12 +34,12 @@ Edit MP3 Tags :
 ./a.out -e -t/-a/-A/-m/-y/-c changing_text mp3filename
 -This allows the user to modify the selected MP3 tag.
 # Editing options:
--t : Edit Title
--a : Edit Artist
--A : Edit Album
--m : Edit Music/Genre
--y : Edit Year
--c : Edit Composer
+# -t : Edit Title
+# -a : Edit Artist
+# -A : Edit Album
+# -m : Edit Music/Genre
+# -y : Edit Year
+# -c : Edit Composer
 
 # Learning Outcomes
 - Gained practical experience in file handling using C.
