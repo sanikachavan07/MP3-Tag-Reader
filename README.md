@@ -33,7 +33,7 @@ View MP3 Tags :
 Edit MP3 Tags :
 ./a.out -e -t/-a/-A/-m/-y/-c changing_text mp3filename
 - This allows the user to modify the selected MP3 tag.
-Editing options:
+- Editing options:
 1) -t : Edit Title
  2) -a : Edit Artist
  3) -A : Edit Album
