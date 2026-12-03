@@ -28,18 +28,18 @@ gcc *.c -o mp3_tag_reader
 # Usage
 View MP3 Tags : 
 ./a.out -v mp3filename
--This displays the metadata information stored in the MP3 file.
+- This displays the metadata information stored in the MP3 file.
 
 Edit MP3 Tags :
 ./a.out -e -t/-a/-A/-m/-y/-c changing_text mp3filename
--This allows the user to modify the selected MP3 tag.
-# Editing options:
-# -t : Edit Title
-# -a : Edit Artist
-# -A : Edit Album
-# -m : Edit Music/Genre
-# -y : Edit Year
-# -c : Edit Composer
+- This allows the user to modify the selected MP3 tag.
+Editing options:
+1) -t : Edit Title
+ 2) -a : Edit Artist
+ 3) -A : Edit Album
+ 4) -m : Edit Music/Genre
+ 5) -y : Edit Year
+ 6) -c : Edit Composer
 
 # Learning Outcomes
 - Gained practical experience in file handling using C.
