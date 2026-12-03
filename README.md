@@ -17,23 +17,23 @@ This project allows users to read and modify metadata information stored in MP3 
 - Pointers
 - Command-Line Arguments
 - ID3v2.3 Metadata Format
-
+  
 # Project Structure
 The project contains separate source and header files for implementing the tag reading and editing operations.
 
 # Compilation
-Compile the source files using GCC:
+Compile the source files using GCC :
 gcc *.c -o mp3_tag_reader
 
 # Usage
-View MP3 Tags
+View MP3 Tags : 
 ./a.out -v mp3filename
-This displays the metadata information stored in the MP3 file.
+-This displays the metadata information stored in the MP3 file.
 
-Edit MP3 Tags
+Edit MP3 Tags :
 ./a.out -e -t/-a/-A/-m/-y/-c changing_text mp3filename
-This allows the user to modify the selected MP3 tag.
-Editing options:
+-This allows the user to modify the selected MP3 tag.
+# Editing options:
 -t : Edit Title
 -a : Edit Artist
 -A : Edit Album
